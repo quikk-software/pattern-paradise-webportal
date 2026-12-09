@@ -44,7 +44,7 @@ export function BottomNavigation() {
               key={item.id}
               type="button"
               className={cn(
-                'px-3 hover:bg-muted/50 group transition-all duration-300 inline-flex flex-col items-center justify-center relative',
+                'cursor-pointer px-3 hover:bg-muted/50 group transition-all duration-300 inline-flex flex-col items-center justify-center relative',
                 item.featured && 'transform hover:scale-105',
               )}
               onClick={() => {
@@ -53,10 +53,10 @@ export function BottomNavigation() {
             >
               {item.featured ? (
                 <div className="relative">
-                  <div className="absolute inset-0 bg-gradient-to-r from-pink-500 via-red-500 to-orange-500 rounded-full blur-sm opacity-75 slow-pulse" />
-                  <div className="absolute inset-0 bg-gradient-to-r from-pink-400 via-red-400 to-orange-400 rounded-full slow-ping opacity-20" />
+                  <div className="absolute inset-0 bg-linear-to-r from-pink-500 via-red-500 to-orange-500 rounded-full blur-sm opacity-75 slow-pulse" />
+                  <div className="absolute inset-0 bg-linear-to-r from-pink-400 via-red-400 to-orange-400 rounded-full slow-ping opacity-20" />
 
-                  <div className="relative bg-gradient-to-r from-pink-500 via-red-500 to-orange-500 rounded-full p-3 shadow-lg transform hover:scale-110 transition-all duration-300">
+                  <div className="relative bg-linear-to-r from-pink-500 via-red-500 to-orange-500 rounded-full p-3 shadow-lg transform hover:scale-110 transition-all duration-300">
                     <item.icon
                       className={cn(
                         'w-6 h-6 text-white transition-all duration-200 group-hover:rotate-12',
