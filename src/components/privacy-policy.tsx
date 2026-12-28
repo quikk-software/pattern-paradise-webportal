@@ -225,9 +225,9 @@ export default function PrivacyPolicy({ privacyPolicyRef }: PrivacyPolicyProps) 
               <p className="mt-2 mb-2">
                 QUIKK Software GmbH
                 <br />
-                Hahler Straße 285
+                Königsberger Straße 22
                 <br />
-                32427 Minden
+                31683 Obernkirchen
                 <br />
                 E-Mail: hello@pattern-paradise.shop
               </p>

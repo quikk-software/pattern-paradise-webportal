@@ -11,8 +11,8 @@ export default function Imprint() {
         <section>
           <h3 className="font-semibold text-lg mb-4">Company Information</h3>
           <p className="font-semibold mb-1">QUIKK Software GmbH</p>
-          <p>Hahler Straße 285</p>
-          <p className="mb-4">32427 Minden</p>
+          <p>Königsberger Straße 22</p>
+          <p className="mb-4">31683 Obernkirchen</p>
           <p>Commercial Register: HRB 17559</p>
           <p>Registration Court: Bad Oeynhausen</p>
           <p>Jurisdication: Germany</p>
@@ -32,8 +32,8 @@ export default function Imprint() {
         <section>
           <h3 className="font-semibold text-lg mb-2">Responsible according to § 18 MStV:</h3>
           <p>Joyce Marvin Rafflenbeul</p>
-          <p>Hahler Straße 285</p>
-          <p>32427 Minden</p>
+          <p>Königsberger Straße 22</p>
+          <p>31683 Obernkirchen</p>
         </section>
 
         <section>
