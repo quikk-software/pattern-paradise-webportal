@@ -500,7 +500,8 @@
       "sendSuccess1": "Ihre Nachricht wurde erfolgreich übermittelt!",
       "sendSuccess2": "Wir melden uns innerhalb von 24–48 Stunden bei Ihnen.",
       "sendError1": "Ihre Nachricht wurde nicht übermittelt.",
-      "sendError2": "Bitte überprüfen Sie Ihre Eingaben und versuchen Sie es erneut."
+      "sendError2": "Bitte überprüfen Sie Ihre Eingaben und versuchen Sie es erneut.",
+      "sendErrorRateLimit": "Sie haben in kurzer Zeit zu viele Nachrichten gesendet. Bitte versuchen Sie es später erneut oder schreiben Sie uns eine E-Mail."
     }
   },
   "swipe": {
