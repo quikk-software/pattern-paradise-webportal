@@ -1,7 +1,7 @@
 'use client';
 
 import { useForm } from 'react-hook-form';
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import axios from 'axios';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -51,6 +51,7 @@ export default function ContactForm() {
   const [isError, setIsError] = useState(false);
   const [isRateLimited, setIsRateLimited] = useState(false);
   const [selectValue, setSelectValue] = useState('');
+  const formOpenedAt = useRef(0);
 
   const { userId } = useSelector((s: Store) => s.auth);
 
@@ -68,6 +69,10 @@ export default function ContactForm() {
     reset,
     formState: { errors },
   } = useForm<FormData>();
+
+  useEffect(() => {
+    formOpenedAt.current = performance.now();
+  }, []);
 
   useEffect(() => {
     switch (action) {
@@ -92,6 +97,7 @@ export default function ContactForm() {
         message: data.message,
         reason: selectValue,
         website: data.website,
+        fillTimeMs: performance.now() - formOpenedAt.current,
       });
       setIsSubmitted(true);
       reset();

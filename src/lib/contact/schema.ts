@@ -2,6 +2,7 @@ import { z } from 'zod';
 import {
   CONTACT_EMAIL_MAX_LENGTH,
   CONTACT_MESSAGE_MAX_LENGTH,
+  CONTACT_MIN_FILL_TIME_MS,
   CONTACT_NAME_MAX_LENGTH,
   CONTACT_REASONS,
 } from '@/lib/contact/constants';
@@ -14,6 +15,7 @@ export const contactRequestSchema = z.object({
   message: z.string().trim().min(10).max(CONTACT_MESSAGE_MAX_LENGTH),
   reason: z.union([z.enum(CONTACT_REASONS), z.literal('')]),
   website: z.string(),
+  fillTimeMs: z.number().min(CONTACT_MIN_FILL_TIME_MS),
 });
 
 export type ContactRequest = z.infer<typeof contactRequestSchema>;
