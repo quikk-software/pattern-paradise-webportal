@@ -500,7 +500,8 @@
       "sendSuccess1": "Your message has been submitted successfully!",
       "sendSuccess2": "We'll get back to you within 24-48 hours.",
       "sendError1": "Your message was not delivered.",
-      "sendError2": "Please check your data input and try again."
+      "sendError2": "Please check your data input and try again.",
+      "sendErrorRateLimit": "You've sent too many messages in a short time. Please try again later or send us an email."
     }
   },
   "swipe": {
